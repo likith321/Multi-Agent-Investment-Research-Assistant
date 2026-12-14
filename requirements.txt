@@ -1,0 +1,24 @@
+# Core pipeline
+groq
+langgraph
+pydantic
+python-dotenv
+requests
+# Market + filing data
+yfinance
+feedparser
+sec-edgar-downloader
+beautifulsoup4
+pandas
+# Retrieval (RAG)
+chromadb
+sentence-transformers
+rank-bm25
+cohere
+# Charts
+plotly
+# Web UI and PDF export
+streamlit
+fpdf2
+# Tests
+pytest

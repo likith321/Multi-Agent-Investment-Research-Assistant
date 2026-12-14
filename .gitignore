@@ -1,0 +1,52 @@
+# Local configuration and credentials
+.env
+.env.*
+
+# Python bytecode, environments, and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# Generated data and reports
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+sec_filings/
+data/
+output/
+cache/
+.cache/
+chroma-*
+.chromadb/
+.groq/
+.langgraph/
+mlruns/
+*.log
+
+# Temporary and build files
+tmp/
+temp_backup/
+build/
+dist/
+*.egg-info/
+pip-log.txt
+monitoring/*.html
+monitoring/*.json
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
